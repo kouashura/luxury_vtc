@@ -1,0 +1,52 @@
+name: luxury_vtc
+description: Application VTC de luxe premium
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  firebase_storage: ^11.6.0
+  # firebase_messaging: ^14.7.0
+  firebase_analytics: ^10.8.0
+
+  # Maps & Localisation
+  # google_maps_flutter: ^2.5.0  # COMMENTÉ - cause des conflits
+  geolocator: ^11.0.0
+  geocoding: ^2.1.1
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # UI / Luxe
+  google_fonts: ^4.0.0
+  animate_do: ^3.3.4
+  lottie: ^2.7.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+
+  # Paiement
+  # flutter_stripe: ^10.1.1  # COMMENTÉ
+
+  # Utils
+  intl: ^0.18.1
+  uuid: ^4.3.3
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.0
+  connectivity_plus: ^5.0.2
+  dio: ^5.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.8
